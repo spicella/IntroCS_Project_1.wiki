@@ -2,7 +2,7 @@
 
 ***
 
-## This page can be used to keep track of the work done/to be done in steps we will decide together: so far, just a blank canvas to be filled later on..
+### This page can be used to keep track of the work done/to be done in steps we will decide together: so far, just a blank canvas to be filled later on..
 
 ***
 
