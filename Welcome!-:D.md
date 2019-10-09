@@ -16,9 +16,9 @@ TBA
 #### Code: 
 TBA
 ### Week 3:
-####Th.: 
+#### Th.: 
 TBA
-####Code: 
+#### Code: 
 TBA
 ### Week 4: Written report, last reviews, celebration!
 
