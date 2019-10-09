@@ -1,5 +1,5 @@
 # Welcome to the IntroCS_Project_1 wiki!
-### This page can be used to keep track of the work done/to be done in steps we will decide together: so far, just a blank canvas to be filled later on..
+### This page can be used to keep track of deadlines: new goals can be decided week by week.. 
 
 ***
 ### Sub-groups (with very soft boundary conditions!):
