@@ -11,11 +11,15 @@ Having coped with the exercise enough to have a clear view--> Solved at least th
 #### Code:
 Your choice!
 ### Week 2:
-####Th.: TBD
-####Code: TBD
+#### Th.: 
+TBA
+#### Code: 
+TBA
 ### Week 3:
-####Th.: TBD
-####Code: TBD
+####Th.: 
+TBA
+####Code: 
+TBA
 ### Week 4: Written report, last reviews, celebration!
 
 ### Sub-groups (with very soft boundary conditions!):
