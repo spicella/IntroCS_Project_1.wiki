@@ -8,14 +8,14 @@
 ### Week 1: 
 #### Th.: 
 Having coped with the exercise enough to have a clear view--> Solved at least the first exercise
-#### Code: 
-Having a running code for simple diploid, with all the desired output to perform the analysis
+#### Code:
+Your choice!
 ### Week 2:
-Th.:
-Code:
+####Th.: TBD
+####Code: TBD
 ### Week 3:
-Th.:
-Code:
+####Th.: TBD
+####Code: TBD
 ### Week 4: Written report, last reviews, celebration!
 
 ### Sub-groups (with very soft boundary conditions!):
