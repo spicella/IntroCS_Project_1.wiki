@@ -6,8 +6,10 @@
 
 ## Deadlines:
 ### Week 1: 
-#### Th.: Having coped with the exercise enough to have a clear view--> Solved at least the first exercise
-#### Code: Having a running code for simple diploid, with all the desired output to perform the analysis
+#### Th.: 
+Having coped with the exercise enough to have a clear view--> Solved at least the first exercise
+#### Code: 
+Having a running code for simple diploid, with all the desired output to perform the analysis
 ### Week 2:
 Th.:
 Code:
