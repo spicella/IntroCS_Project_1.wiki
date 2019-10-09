@@ -2,6 +2,10 @@
 ### This page can be used to keep track of the work done/to be done in steps we will decide together: so far, just a blank canvas to be filled later on..
 
 ***
+### Sub-groups (with very soft boundary conditions!):
+* Code: Janneke, Paul, Anouar
+* Th.: Italians :)
+***
 
 
 ## Deadlines:
@@ -21,7 +25,3 @@ TBA
 #### Code: 
 TBA
 ### Week 4: Written report, last reviews, celebration!
-
-### Sub-groups (with very soft boundary conditions!):
-* Code: Janneke, Paul, Anouar
-* Th.: Italians :)
