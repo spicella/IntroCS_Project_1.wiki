@@ -9,19 +9,16 @@
 
 
 ## Deadlines:
-### Week 1: 
+### Week 23/10-30/10: 
 #### Th.: 
-Having coped with the exercise enough to have a clear view--> Solved at least the first exercise
+Complete LaTeX for th.part
 #### Code:
-Your choice!
-### Week 2:
+Set the simulations procedure (from raw code to plots!)
+### Week 30/10-6/11:
 #### Th.: 
-TBA
+Labor lime on LaTeX
 #### Code: 
-TBA
-### Week 3:
-#### Th.: 
-TBA
-#### Code: 
-TBA
+Second general run (if needed)
+### Week 6/11 - 13/11:
+REFINE LaTeX and enjoy!
 ### Week 4: Written report, last reviews, celebration!
